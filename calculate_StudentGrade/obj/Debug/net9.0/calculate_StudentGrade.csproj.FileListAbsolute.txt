@@ -1,0 +1,14 @@
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/bin/Debug/net9.0/calculate_StudentGrade
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/bin/Debug/net9.0/calculate_StudentGrade.deps.json
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/bin/Debug/net9.0/calculate_StudentGrade.runtimeconfig.json
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/bin/Debug/net9.0/calculate_StudentGrade.dll
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/bin/Debug/net9.0/calculate_StudentGrade.pdb
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.AssemblyInfoInputs.cache
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.AssemblyInfo.cs
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.csproj.CoreCompileInputs.cache
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.dll
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/refint/calculate_StudentGrade.dll
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.pdb
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/calculate_StudentGrade.genruntimeconfig.cache
+/Users/dduarte/Projects/CSharp/Calculate_StudentGrade/calculate_StudentGrade/obj/Debug/net9.0/ref/calculate_StudentGrade.dll
